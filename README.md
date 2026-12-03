@@ -10,7 +10,7 @@ Open `index.html` in a browser, or serve the folder with any static file server.
 
 ```sh
 docker build -t neon-rift .
-docker run --rm -p 8080:80 neon-rift
+docker run --rm -p 8080:8080 neon-rift
 ```
 
 Open <http://localhost:8080>.
