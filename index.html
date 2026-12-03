@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050814" />
+    <meta name="description" content="Neon Rift — a 3D-styled browser space invaders game." />
+    <title>Neon Rift</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-label="Neon Rift arcade game">
+      <header class="hud">
+        <div class="brand"><span class="brand-mark"></span>NEON RIFT</div>
+        <div class="stat"><span>SCORE</span><strong id="score">000000</strong></div>
+        <div class="stat"><span>WAVE</span><strong id="wave">01</strong></div>
+        <div class="stat"><span>LIVES</span><strong id="lives">◆ ◆ ◆</strong></div>
+        <button id="soundButton" class="sound-button" type="button" aria-label="Toggle sound">SOUND ON</button>
+      </header>
+
+      <section class="stage-wrap">
+        <canvas id="gameCanvas" aria-label="Space Invaders game canvas"></canvas>
+        <div class="scanlines" aria-hidden="true"></div>
+        <div id="overlay" class="overlay">
+          <div class="eyebrow">SECTOR 09 // BREACH DETECTED</div>
+          <h1 id="overlayTitle">NEON<br /><em>RIFT</em></h1>
+          <p id="overlayText">The void is moving. Hold the line.</p>
+          <button id="startButton" class="start-button" type="button">START MISSION</button>
+          <div class="controls-hint">
+            <span><kbd>←</kbd><kbd>→</kbd> MOVE</span>
+            <span><kbd>SPACE</kbd> FIRE</span>
+            <span><kbd>P</kbd> PAUSE</span>
+          </div>
+        </div>
+        <div id="pauseBadge" class="pause-badge" hidden>PAUSED</div>
+      </section>
+
+      <footer class="mobile-controls" aria-label="Touch controls">
+        <button id="leftButton" type="button" aria-label="Move left">◀</button>
+        <button id="fireButton" class="fire" type="button" aria-label="Fire">FIRE</button>
+        <button id="rightButton" type="button" aria-label="Move right">▶</button>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
